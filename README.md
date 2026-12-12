@@ -1,5 +1,7 @@
 # TTTC3313 Principles of Data Science: Project 1
 
+We are from Class 3IT2, set 8. Session Monday 4pm to 6pm
+
 Exploratory Data Analysis (EDA) and Data Quality Assessment of two housing datasets.
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/a209895-ukm/data-science-project1/blob/main/Project1_EDA_Data_Quality.ipynb)
