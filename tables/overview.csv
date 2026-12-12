@@ -1,0 +1,9 @@
+,Melbourne,King County
+Rows,34857,21613
+Columns,21,21
+Features (excl. ID and target),19,19
+First date,2016-01-28,2014-05-02
+Last date,2018-03-17,2015-05-27
+Target,Price (AUD),price (USD)
+Missing target,7610,0
+Total missing cells,100975,0

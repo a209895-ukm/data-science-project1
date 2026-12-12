@@ -1,0 +1,10 @@
+Feature,Count,% Miss.,Card.,Mode,Mode Freq.,Mode %,2nd Mode,2nd Mode Freq.,2nd Mode %
+Suburb,34857,0.0,351,Reservoir,844,2.42,Bentleigh East,583,1.67
+Address,34857,0.0,34009,5 Charles St,6,0.02,25 William St,4,0.01
+Type,34857,0.0,3,h,23980,68.8,u,7297,20.93
+Method,34857,0.0,9,S,19744,56.64,SP,5095,14.62
+SellerG,34857,0.0,388,Jellis,3359,9.64,Nelson,3236,9.28
+Date,34857,0.0,78,28/10/2017,1119,3.21,17/03/2018,970,2.78
+Postcode,34857,0.0,211,3073.0,844,2.42,3046.0,638,1.83
+CouncilArea,34857,0.01,33,Boroondara City Council,3675,10.54,Darebin City Council,2851,8.18
+Regionname,34857,0.01,8,Southern Metropolitan,11836,33.96,Northern Metropolitan,9557,27.42
