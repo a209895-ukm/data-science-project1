@@ -1,0 +1,17 @@
+Dataset,Feature,Data quality issue,Potential handling strategy
+Melbourne,BuildingArea,Missing values (60.6%),Remove the feature: too much is missing to impute reliably
+Melbourne,YearBuilt,Missing values (55.4%); impossible values 1196 and 2106,Remove the two invalid years; remove the feature or flag missing if used later
+Melbourne,Landsize,"Missing values (33.9%); 2,437 zeros; outliers up to 433,014",Treat 0 as missing; cap extreme values (clamp); impute by property type
+Melbourne,Price (target),Missing values (21.8%),Remove rows without a price; do not impute the target
+Melbourne,"Bedroom2, Bathroom, Car","Missing values (23.6–25.0%), missing together in 8,217 rows",Distribution-based imputation (Lab 4) or remove those rows
+Melbourne,"Lattitude, Longtitude",Missing values (22.9%),"Impute from the suburb median, or leave out"
+Melbourne,"Rooms, Bedroom2",Irregular cardinality: Bedroom2 > Rooms in 279 rows; r = 0.95,"Keep Rooms, remove Bedroom2"
+Melbourne,"SellerG, Suburb",Irregular cardinality: case variants of the same name,"Standardise text (lower-case, trim) and merge variants"
+Melbourne,Postcode,Irregular cardinality: category stored as a number,Convert to categorical type
+Melbourne,"Price, Landsize, BuildingArea","Outliers, strong positive skew",Keep valid values; log transform (np.log1p) before modelling
+King County,bedrooms,"Outlier: 33 bedrooms with 1,620 sq ft; 13 rows with 0",Correct or remove the 33-bedroom row; check 0-bedroom rows
+King County,bathrooms,Hidden missing: 10 rows with 0,Treat 0 as missing and impute with the median
+King County,yr_renovated,Hidden missing: 0 means no renovation (95.8%),Convert to a binary feature 'renovated' (0/1)
+King County,id,Irregular cardinality: 353 rows are repeat sales of 176 houses,Keep as separate sales; remove id before modelling
+King County,"zipcode, waterfront, view, condition, grade",Irregular cardinality: categories stored as numbers,Convert to categorical type
+King County,"price, sqft_lot, sqft_living","Outliers, strong positive skew",Keep valid values; log transform (np.log1p) before modelling

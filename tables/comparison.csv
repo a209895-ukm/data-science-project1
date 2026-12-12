@@ -1,0 +1,11 @@
+,Melbourne,King County
+Rows,"34,857","21,613"
+Columns,21,21
+Total missing cells,"100,975",0
+% of all cells missing,13.79,0
+Features with missing values,14,0
+Missing target values,"7,610",0
+Exact duplicate rows,1,0
+Features with spelling variants,2,0
+Impossible or suspect values (rows),152,24
+Features with IQR outliers,12,12
