@@ -7,6 +7,7 @@ Melbourne,"Bedroom2, Bathroom, Car","Missing values (23.6–25.0%), missing toge
 Melbourne,"Lattitude, Longtitude",Missing values (22.9%),"Impute from the suburb median, or leave out"
 Melbourne,"Rooms, Bedroom2",Irregular cardinality: Bedroom2 > Rooms in 279 rows; r = 0.95,"Keep Rooms, remove Bedroom2"
 Melbourne,"SellerG, Suburb",Irregular cardinality: case variants of the same name,"Standardise text (lower-case, trim) and merge variants"
+Melbourne,All features,1 exact duplicate row,Remove the duplicate row before modelling
 Melbourne,Postcode,Irregular cardinality: category stored as a number,Convert to categorical type
 Melbourne,"Price, Landsize, BuildingArea","Outliers, strong positive skew",Keep valid values; log transform (np.log1p) before modelling
 King County,bedrooms,"Outlier: 33 bedrooms with 1,620 sq ft; 13 rows with 0",Correct or remove the 33-bedroom row; check 0-bedroom rows
