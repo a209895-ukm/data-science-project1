@@ -9,3 +9,5 @@ Exact duplicate rows,1,0
 Features with spelling variants,2,0
 Impossible or suspect values (unique rows),152,17
 Features with IQR outliers,12,12
+Rows with a target value (usefulness),"27,247","21,613"
+Strongest correlation with the target (usefulness),0.47 (Rooms),0.70 (sqft_living)
