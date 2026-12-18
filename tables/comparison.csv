@@ -7,5 +7,5 @@ Features with missing values,14,0
 Missing target values,"7,610",0
 Exact duplicate rows,1,0
 Features with spelling variants,2,0
-Impossible or suspect values (rows),152,24
+Impossible or suspect values (unique rows),152,17
 Features with IQR outliers,12,12
